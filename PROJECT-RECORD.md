@@ -68,3 +68,25 @@ An Excel analysis of 50 online shopping transactions. The project examines custo
 
 ## Current Limitations
 I do not currently have a résumé file or LinkedIn profile, so neither is included as a completed item. I have not claimed employment experience, professional qualifications, or certifications that I do not have.
+
+
+## Portfolio Checkpoint Update
+
+### Added
+- Added an Integrated Build section featuring Bench & Bolt.
+- Added a Group Case Study section featuring Predictive Maintenance in Operations.
+- Added navigation links to both sections.
+- Included project details, testing results, and links to the project repository and group presentation.
+
+### Checked
+- Opened the updated portfolio locally.
+- Confirmed the navigation links work.
+- Confirmed the Bench & Bolt repository and Google Slides links open.
+- Checked the layout in a mobile screen preview.
+- Tested keyboard navigation using Tab, Shift + Tab, and Enter.
+
+### Still Next
+- Publish the latest portfolio changes.
+- Complete a classmate review and make any needed improvements.
+- Continue working toward peer review and final customer acceptance for Bench & Bolt.
+- Add a résumé and LinkedIn profile when available.
